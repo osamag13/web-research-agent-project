@@ -27,8 +27,8 @@ Try it here: [Web Research Agent](https://web-research-agent-project-9uupw6fmtbn
 
 ## 📸 Screenshot
 
-![Web Research Agent Screenshot](screenshots/screenshot_1.png)
-![Web Research Agent Screenshot](screenshots/screenshot_2.png)
+![Web Research Agent Screenshot](screenshots/Screenshot_1.png)
+![Web Research Agent Screenshot](screenshots/Screenshot_2.png)
 
 ## ⚙️ How It Works
 
